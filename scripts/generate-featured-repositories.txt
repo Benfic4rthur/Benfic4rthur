@@ -3,7 +3,7 @@ const crypto = require('crypto');
 
 const user = process.env.GITHUB_USER || 'Benfic4rthur';
 const inputPath = process.argv[2];
-const svgPath = 'assets/profile-header-v7.svg';
+const svgPath = 'assets/profile-header-v8.svg';
 const readmePath = 'README.md';
 const startMarker = '<!-- FEATURED_REPOS_START -->';
 const endMarker = '<!-- FEATURED_REPOS_END -->';
@@ -88,11 +88,11 @@ const after = svg.slice(svg.indexOf(endMarker));
 const nextSvg = before + '\n' + generated + '\n      ' + after;
 fs.writeFileSync(svgPath, nextSvg);
 
-const hash = crypto.createHash('sha1').update(generated).digest('hex').slice(0, 12);
+const hash = crypto.createHash('sha1').update(nextSvg).digest('hex').slice(0, 12);
 const readme = fs.readFileSync(readmePath, 'utf8');
 const nextReadme = readme.replace(
-  /profile-header-v7\.svg(?:\?v=[^"' )]+)?/g,
-  'profile-header-v7.svg?v=' + hash
+  /profile-header-v8\.svg(?:\?v=[^"' )]+)?/g,
+  'profile-header-v8.svg?v=' + hash
 );
 fs.writeFileSync(readmePath, nextReadme);
 

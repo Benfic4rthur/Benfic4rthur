@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://raw.githubusercontent.com/Benfic4rthur/Benfic4rthur/refs/heads/main/assets/profile-header-v7.svg?v=63831853940d" target="_blank" rel="noopener noreferrer">
-  <img src="./assets/profile-header-v7.svg?v=63831853940d" alt="Arthur Benfica Graff" width="100%" />
+  <img src="https://raw.githubusercontent.com/Benfic4rthur/Benfic4rthur/refs/heads/main/assets/profile-header-v7.svg?v=63831853940d" alt="Arthur Benfica Graff" width="100%" />
 </a>
 
 <br/>

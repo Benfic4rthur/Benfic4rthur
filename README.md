@@ -22,30 +22,6 @@ Brazil-based software engineer with 19+ years of experience. I build backend sys
 
 </details>
 
-## Selected projects
-
-<!-- PROFILE_PROJECTS_START -->
-
-### [TunaBot](https://github.com/Benfic4rthur/tunabot)
-
-Multi-agent coding desktop app with configurable GPT, Claude and Antigravity workflows.
-
-TypeScript · React · AI Agents · 0 stars · 0 forks
-
-### [Eclipse Protocol](https://github.com/Benfic4rthur/eclipse-protocol)
-
-First-person orbital exploration and horror in a single HTML file, built using WebGPU.
-
-HTML · WebGPU · Game · 0 stars · 0 forks
-
-### [easyRenderCreate](https://github.com/Benfic4rthur/easyRenderCreate)
-
-Agent skill for generating prompts for code-only scenes, games and videos.
-
-AI Skills · WebGPU · Prompts · 2 stars · 0 forks
-
-<!-- PROFILE_PROJECTS_END -->
-
 ## GitHub activity
 
 <!-- PROFILE_STATS_START -->

@@ -154,11 +154,17 @@ for (const project of featured) {
 }
 const projectStart = '<!-- PROFILE_PROJECTS_START -->';
 const projectEnd = '<!-- PROFILE_PROJECTS_END -->';
-if (!nextReadme.includes(projectStart) || !nextReadme.includes(projectEnd)) {
-  throw new Error('Featured project README markers not found.');
+const hasProjectStart = nextReadme.includes(projectStart);
+const hasProjectEnd = nextReadme.includes(projectEnd);
+if (hasProjectStart !== hasProjectEnd) {
+  throw new Error('Incomplete featured project README markers.');
 }
-const section = '\n' + cards.join('\n\n') + '\n';
-nextReadme = nextReadme.slice(0, nextReadme.indexOf(projectStart) + projectStart.length)
-  + '\n' + section + '\n' + nextReadme.slice(nextReadme.indexOf(projectEnd));
+// When the curated section is omitted, still update the recent repository carousel
+// and its cache key without inserting a new section.
+if (hasProjectStart && hasProjectEnd) {
+  const section = '\n' + cards.join('\n\n') + '\n';
+  nextReadme = nextReadme.slice(0, nextReadme.indexOf(projectStart) + projectStart.length)
+    + '\n' + section + '\n' + nextReadme.slice(nextReadme.indexOf(projectEnd));
+}
 if (nextReadme !== readme) fs.writeFileSync(readmePath, nextReadme);
 console.log('Featured repositories: ' + repos.map(repo => repo.name).join(', '));

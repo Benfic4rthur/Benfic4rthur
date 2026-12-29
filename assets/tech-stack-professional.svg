@@ -1,52 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="355" viewBox="0 0 1000 355" role="img" aria-label="Technology stack and tools">
-<defs><linearGradient id="card" x2="1" y2="1"><stop stop-color="#10192b"/><stop offset="1" stop-color="#0b101a"/></linearGradient></defs>
-<rect x=".5" y=".5" width="999" height="354" rx="15" fill="#080e18" stroke="#344159"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="354" viewBox="0 0 1000 354" role="img" aria-labelledby="title desc">
+<title id="title">Technical expertise</title>
+<desc id="desc">Backend: Java · Spring Boot · Node.js · Express, Python · C# · PHP · Delphi; Frontend: React · Angular · Next.js · TypeScript · JavaScript, HTML5 · CSS3 · Sass · Tailwind · Bootstrap · jQuery, React Router · Styled Components · Ant Design; Desktop &amp; mobile: Electron · Swift · SwiftUI · React Native; Artificial intelligence: AI agents · Local LLMs · RAG · OpenAI · Groq; Data &amp; databases: PostgreSQL · SQLite · MySQL · MariaDB, MongoDB · SQL Server · Firebase · Prisma · JSON; Infrastructure &amp; tools: Docker · AWS · Azure · Git · Vercel · GitHub Pages, npm · Yarn · Postman · Figma · Prettier, VS Code · NetBeans · Eclipse</desc>
 <g font-family="system-ui,Segoe UI,Arial,sans-serif">
-<text x="28" y="37" font-size="23" font-weight="700" fill="#f1f5f9">Technology stack</text>
-<g transform="translate(25 55)"><rect width="310" height="132" rx="12" fill="url(#card)" stroke="#a78bfa" stroke-opacity=".8"/>
-<rect x="15" y="16" width="4" height="19" rx="2" fill="#a78bfa"/><text x="29" y="31" font-size="17" font-weight="700" fill="#a78bfa">Backend</text>
-<rect x="15" y="47" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="60.5" y="61" fill="#e1e9f5" text-anchor="middle" font-size="12">Java</text>
-<rect x="109" y="47" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="154.5" y="61" fill="#e1e9f5" text-anchor="middle" font-size="12">Spring Boot</text>
-<rect x="203" y="47" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="248.5" y="61" fill="#e1e9f5" text-anchor="middle" font-size="12">Node.js</text>
-<rect x="15" y="72" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="60.5" y="86" fill="#e1e9f5" text-anchor="middle" font-size="12">Python</text>
-<rect x="109" y="72" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="154.5" y="86" fill="#e1e9f5" text-anchor="middle" font-size="12">C#</text>
-<rect x="203" y="72" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="248.5" y="86" fill="#e1e9f5" text-anchor="middle" font-size="12">PHP</text>
-<rect x="15" y="97" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="60.5" y="111" fill="#e1e9f5" text-anchor="middle" font-size="12">Delphi</text>
+<g transform="translate(0 0)">
+<rect x=".5" y=".5" width="493" height="125" rx="7" fill="#161b22" stroke="#30363d"/>
+<g transform="translate(19 16)" stroke="#91a8c3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="2" width="19" height="7" rx="1.5"/><rect x="1" y="12" width="19" height="7" rx="1.5"/><path d="M5 5.5h.2M5 15.5h.2"/></g>
+<text x="51" y="34" font-size="17" font-weight="650" fill="#e6edf3">Backend</text>
+<path d="M19 46H474" stroke="#30363d"/>
+<text x="19" y="67" font-size="15" fill="#bec8d4">Java · Spring Boot · Node.js · Express</text>
+<text x="19" y="89" font-size="15" fill="#bec8d4">Python · C# · PHP · Delphi</text>
 </g>
-<g transform="translate(345 55)"><rect width="310" height="132" rx="12" fill="url(#card)" stroke="#38bdf8" stroke-opacity=".8"/>
-<rect x="15" y="16" width="4" height="19" rx="2" fill="#38bdf8"/><text x="29" y="31" font-size="17" font-weight="700" fill="#38bdf8">Frontend</text>
-<rect x="15" y="47" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="60.5" y="61" fill="#e1e9f5" text-anchor="middle" font-size="12">React</text>
-<rect x="109" y="47" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="154.5" y="61" fill="#e1e9f5" text-anchor="middle" font-size="12">Angular</text>
-<rect x="203" y="47" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="248.5" y="61" fill="#e1e9f5" text-anchor="middle" font-size="12">TypeScript</text>
-<rect x="15" y="72" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="60.5" y="86" fill="#e1e9f5" text-anchor="middle" font-size="12">Next.js</text>
-<rect x="109" y="72" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="154.5" y="86" fill="#e1e9f5" text-anchor="middle" font-size="12">JavaScript</text>
-<rect x="203" y="72" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="248.5" y="86" fill="#e1e9f5" text-anchor="middle" font-size="12">HTML / CSS</text>
-<rect x="15" y="97" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="60.5" y="111" fill="#e1e9f5" text-anchor="middle" font-size="12">Tailwind</text>
+<g transform="translate(506 0)">
+<rect x=".5" y=".5" width="493" height="125" rx="7" fill="#161b22" stroke="#30363d"/>
+<g transform="translate(19 16)" stroke="#91a8c3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="2" width="19" height="17" rx="2"/><path d="M1 7h19M5 4.5h.2M8 4.5h.2"/></g>
+<text x="51" y="34" font-size="17" font-weight="650" fill="#e6edf3">Frontend</text>
+<path d="M19 46H474" stroke="#30363d"/>
+<text x="19" y="67" font-size="15" fill="#bec8d4">React · Angular · Next.js · TypeScript · JavaScript</text>
+<text x="19" y="89" font-size="15" fill="#bec8d4">HTML5 · CSS3 · Sass · Tailwind · Bootstrap · jQuery</text>
+<text x="19" y="111" font-size="15" fill="#bec8d4">React Router · Styled Components · Ant Design</text>
 </g>
-<g transform="translate(665 55)"><rect width="310" height="132" rx="12" fill="url(#card)" stroke="#f472b6" stroke-opacity=".8"/>
-<rect x="15" y="16" width="4" height="19" rx="2" fill="#f472b6"/><text x="29" y="31" font-size="17" font-weight="700" fill="#f472b6">Desktop / Mobile</text>
-<rect x="15" y="47" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="60.5" y="61" fill="#e1e9f5" text-anchor="middle" font-size="12">Electron</text>
-<rect x="109" y="47" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="154.5" y="61" fill="#e1e9f5" text-anchor="middle" font-size="12">Swift</text>
-<rect x="203" y="47" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="248.5" y="61" fill="#e1e9f5" text-anchor="middle" font-size="12">SwiftUI</text>
-<rect x="15" y="72" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="60.5" y="86" fill="#e1e9f5" text-anchor="middle" font-size="10">React Native</text>
+<g transform="translate(0 132)">
+<rect x=".5" y=".5" width="493" height="89" rx="7" fill="#161b22" stroke="#30363d"/>
+<g transform="translate(19 16)" stroke="#91a8c3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="11" rx="1.5"/><path d="M5 18h7m-3-4v4"/><rect x="14" y="9" width="6" height="10" rx="1.5"/></g>
+<text x="51" y="34" font-size="17" font-weight="650" fill="#e6edf3">Desktop &amp; mobile</text>
+<path d="M19 46H474" stroke="#30363d"/>
+<text x="19" y="67" font-size="15" fill="#bec8d4">Electron · Swift · SwiftUI · React Native</text>
 </g>
-<g transform="translate(185 202)"><rect width="310" height="132" rx="12" fill="url(#card)" stroke="#fbbf24" stroke-opacity=".8"/>
-<rect x="15" y="16" width="4" height="19" rx="2" fill="#fbbf24"/><text x="29" y="31" font-size="17" font-weight="700" fill="#fbbf24">AI &amp; Data</text>
-<rect x="15" y="47" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="60.5" y="61" fill="#e1e9f5" text-anchor="middle" font-size="12">Local LLMs</text>
-<rect x="109" y="47" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="154.5" y="61" fill="#e1e9f5" text-anchor="middle" font-size="12">AI Agents</text>
-<rect x="203" y="47" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="248.5" y="61" fill="#e1e9f5" text-anchor="middle" font-size="12">RAG</text>
-<rect x="15" y="72" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="60.5" y="86" fill="#e1e9f5" text-anchor="middle" font-size="12">OpenAI</text>
-<rect x="109" y="72" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="154.5" y="86" fill="#e1e9f5" text-anchor="middle" font-size="12">Groq</text>
+<g transform="translate(506 132)">
+<rect x=".5" y=".5" width="493" height="89" rx="7" fill="#161b22" stroke="#30363d"/>
+<g transform="translate(19 16)" stroke="#91a8c3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 2v17M10.5 3C7 0 4 3 4 6 0 7 0 12 4 13c-1 4 3 8 6.5 5m0-15C14 0 17 3 17 6c4 1 4 6 0 7 1 4-3 8-6.5 5M4 6l3 2M17 6l-3 2"/></g>
+<text x="51" y="34" font-size="17" font-weight="650" fill="#e6edf3">Artificial intelligence</text>
+<path d="M19 46H474" stroke="#30363d"/>
+<text x="19" y="67" font-size="15" fill="#bec8d4">AI agents · Local LLMs · RAG · OpenAI · Groq</text>
 </g>
-<g transform="translate(505 202)"><rect width="310" height="132" rx="12" fill="url(#card)" stroke="#34d399" stroke-opacity=".8"/>
-<rect x="15" y="16" width="4" height="19" rx="2" fill="#34d399"/><text x="29" y="31" font-size="17" font-weight="700" fill="#34d399">Infrastructure</text>
-<rect x="15" y="47" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="60.5" y="61" fill="#e1e9f5" text-anchor="middle" font-size="12">Docker</text>
-<rect x="109" y="47" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="154.5" y="61" fill="#e1e9f5" text-anchor="middle" font-size="12">PostgreSQL</text>
-<rect x="203" y="47" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="248.5" y="61" fill="#e1e9f5" text-anchor="middle" font-size="12">AWS</text>
-<rect x="15" y="72" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="60.5" y="86" fill="#e1e9f5" text-anchor="middle" font-size="12">Git</text>
-<rect x="109" y="72" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="154.5" y="86" fill="#e1e9f5" text-anchor="middle" font-size="12">SQLite</text>
-<rect x="203" y="72" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="248.5" y="86" fill="#e1e9f5" text-anchor="middle" font-size="12">MongoDB</text>
-<rect x="15" y="97" width="91" height="21" rx="10" fill="#182537" stroke="#2a3b50"/><text x="60.5" y="111" fill="#e1e9f5" text-anchor="middle" font-size="12">Azure</text>
+<g transform="translate(0 228)">
+<rect x=".5" y=".5" width="493" height="125" rx="7" fill="#161b22" stroke="#30363d"/>
+<g transform="translate(19 16)" stroke="#91a8c3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="10.5" cy="4" rx="9" ry="3"/><path d="M1.5 4v13c0 4 18 4 18 0V4M1.5 10.5c0 4 18 4 18 0"/></g>
+<text x="51" y="34" font-size="17" font-weight="650" fill="#e6edf3">Data &amp; databases</text>
+<path d="M19 46H474" stroke="#30363d"/>
+<text x="19" y="67" font-size="15" fill="#bec8d4">PostgreSQL · SQLite · MySQL · MariaDB</text>
+<text x="19" y="89" font-size="15" fill="#bec8d4">MongoDB · SQL Server · Firebase · Prisma · JSON</text>
+</g>
+<g transform="translate(506 228)">
+<rect x=".5" y=".5" width="493" height="125" rx="7" fill="#161b22" stroke="#30363d"/>
+<g transform="translate(19 16)" stroke="#91a8c3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 6 6-4 4-6-6M9 10l-7 7 3 3 7-7M14 12l5 5-2 2-5-5"/></g>
+<text x="51" y="34" font-size="17" font-weight="650" fill="#e6edf3">Infrastructure &amp; tools</text>
+<path d="M19 46H474" stroke="#30363d"/>
+<text x="19" y="67" font-size="15" fill="#bec8d4">Docker · AWS · Azure · Git · Vercel · GitHub Pages</text>
+<text x="19" y="89" font-size="15" fill="#bec8d4">npm · Yarn · Postman · Figma · Prettier</text>
+<text x="19" y="111" font-size="15" fill="#bec8d4">VS Code · NetBeans · Eclipse</text>
 </g>
 </g>
 </svg>

@@ -1,10 +1,26 @@
-# Arthur Benfica Graff
-
-**Software Engineer · Product Builder**
+<img src="./assets/profile-hero.svg?v=6c2d8e2af70e" alt="Arthur Benfica Graff, Software Engineer and Product Builder" width="100%" />
 
 Brazil-based software engineer with 19+ years of experience. I build backend systems, full-stack applications, cross-platform products and AI-powered tools, with a focus on practical engineering and maintainability.
 
 [Portfolio](https://allm4.com/) · [LinkedIn](https://www.linkedin.com/in/benfic4rthur/) · [Repositories](https://github.com/Benfic4rthur?tab=repositories)
+
+## Technical expertise
+
+<img src="./assets/tech-stack-professional.svg?v=427205b7deb3" alt="Technical expertise, including backend, frontend, desktop and mobile, artificial intelligence, databases, infrastructure and tools. Expand the full list below for individual technologies." width="100%" />
+
+<details>
+<summary>Full technology list</summary>
+
+| Area | Technologies |
+| :--- | :--- |
+| Backend | Java, Spring Boot, Node.js, Express, Python, C#, PHP, Delphi |
+| Frontend | React, Angular, Next.js, TypeScript, JavaScript, HTML5, CSS3, Sass, Tailwind, Bootstrap, jQuery, React Router, Styled Components, Ant Design |
+| Desktop & mobile | Electron, Swift, SwiftUI, React Native |
+| Artificial intelligence | AI agents, local LLMs, RAG, OpenAI, Groq |
+| Data & databases | PostgreSQL, SQLite, MySQL, MariaDB, MongoDB, SQL Server, Firebase, Prisma, JSON |
+| Infrastructure & tools | Docker, AWS, Azure, Git, Vercel, GitHub Pages, npm, Yarn, Postman, Figma, Prettier, VS Code, NetBeans, Eclipse |
+
+</details>
 
 ## Selected projects
 
@@ -29,23 +45,6 @@ Agent skill for generating prompts for code-only scenes, games and videos.
 AI Skills · WebGPU · Prompts · 2 stars · 0 forks
 
 <!-- PROFILE_PROJECTS_END -->
-
-## Technical expertise
-
-| Area | Technologies |
-| :--- | :--- |
-| Backend | Java, Spring Boot, Node.js, Python, C#, PHP, Delphi |
-| Frontend | React, Angular, TypeScript, Next.js, JavaScript, HTML, CSS, Tailwind |
-| Desktop & mobile | Electron, Swift, SwiftUI, React Native |
-| Artificial intelligence | AI agents, local LLMs, RAG, OpenAI, Groq |
-| Data & infrastructure | PostgreSQL, SQLite, MongoDB, Docker, AWS, Azure, Git |
-
-<details>
-<summary>Additional technologies and tools</summary>
-
-MariaDB, MySQL, Firebase, Prisma, SQL Server, jQuery, Bootstrap, Sass, React Router, Styled Components, Ant Design, Vercel, GitHub Pages, npm, Yarn, Postman, Figma, Prettier, VS Code, NetBeans and Eclipse.
-
-</details>
 
 ## GitHub activity
 

@@ -1,17 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="354" viewBox="0 0 1000 354" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="605" viewBox="0 0 1000 605" role="img" aria-labelledby="title desc">
 <title id="title">Technical expertise</title>
-<desc id="desc">Backend: Java · Spring Boot · Node.js · Express, Python · C# · PHP · Delphi; Frontend: React · Angular · Next.js · TypeScript · JavaScript, HTML5 · CSS3 · Sass · Tailwind · Bootstrap · jQuery, React Router · Styled Components · Ant Design; Desktop &amp; mobile: Electron · Swift · SwiftUI · React Native; Artificial intelligence: AI agents · Local LLMs · RAG · OpenAI · Groq; Data &amp; databases: PostgreSQL · SQLite · MySQL · MariaDB, MongoDB · SQL Server · Firebase · Prisma · JSON; Infrastructure &amp; tools: Docker · AWS · Azure · Git · Vercel · GitHub Pages, npm · Yarn · Postman · Figma · Prettier, VS Code · NetBeans · Eclipse</desc>
+<desc id="desc">Backend &amp; integrations: Java · Spring Boot · Node.js · Express, Python · C# · PHP · Delphi, Baileys · WPPConnect · WebSocket; Frontend: React · Angular · Next.js · TypeScript · JavaScript, HTML5 · CSS3 · Sass · Tailwind · Bootstrap · jQuery, React Router · Styled Components · Ant Design; Desktop &amp; mobile: Electron · Swift · SwiftUI · React Native, NSIS · Windows DPAPI; AI &amp; agent systems: AI agents · Local LLMs · RAG · Multi-agent systems, OpenAI · GPT · Claude · Groq · Qwen · Whisper, Agent orchestration · Local AI; Data &amp; databases: PostgreSQL · SQLite · MySQL · MariaDB, MongoDB · SQL Server · Firebase · Prisma · JSON, Oracle Database · PL/SQL · Elasticsearch; Graphics &amp; simulation: WebGPU · WGSL · Web Audio API, GPU computing · Procedural generation; Automation &amp; testing: Playwright · GitHub Actions, Jest · Cypress · React Testing Library; Low-code &amp; enterprise: Oracle APEX · Sydle; Infrastructure &amp; cloud: Docker · AWS · Azure · Git, Vercel · GitHub Pages; Developer tools: npm · Yarn · Postman · Figma · Prettier, VS Code · NetBeans · Eclipse</desc>
 <g font-family="system-ui,Segoe UI,Arial,sans-serif">
 <g transform="translate(0 0)">
-<rect x=".5" y=".5" width="493" height="125" rx="7" fill="#161b22" stroke="#30363d"/>
+<rect x=".5" y=".5" width="493" height="124" rx="7" fill="#161b22" stroke="#30363d"/>
 <g transform="translate(19 16)" stroke="#91a8c3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="2" width="19" height="7" rx="1.5"/><rect x="1" y="12" width="19" height="7" rx="1.5"/><path d="M5 5.5h.2M5 15.5h.2"/></g>
-<text x="51" y="34" font-size="17" font-weight="650" fill="#e6edf3">Backend</text>
+<text x="51" y="34" font-size="17" font-weight="650" fill="#e6edf3">Backend &amp; integrations</text>
 <path d="M19 46H474" stroke="#30363d"/>
 <text x="19" y="67" font-size="15" fill="#bec8d4">Java · Spring Boot · Node.js · Express</text>
 <text x="19" y="89" font-size="15" fill="#bec8d4">Python · C# · PHP · Delphi</text>
+<text x="19" y="111" font-size="15" fill="#bec8d4">Baileys · WPPConnect · WebSocket</text>
 </g>
 <g transform="translate(506 0)">
-<rect x=".5" y=".5" width="493" height="125" rx="7" fill="#161b22" stroke="#30363d"/>
+<rect x=".5" y=".5" width="493" height="124" rx="7" fill="#161b22" stroke="#30363d"/>
 <g transform="translate(19 16)" stroke="#91a8c3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="2" width="19" height="17" rx="2"/><path d="M1 7h19M5 4.5h.2M8 4.5h.2"/></g>
 <text x="51" y="34" font-size="17" font-weight="650" fill="#e6edf3">Frontend</text>
 <path d="M19 46H474" stroke="#30363d"/>
@@ -19,36 +20,70 @@
 <text x="19" y="89" font-size="15" fill="#bec8d4">HTML5 · CSS3 · Sass · Tailwind · Bootstrap · jQuery</text>
 <text x="19" y="111" font-size="15" fill="#bec8d4">React Router · Styled Components · Ant Design</text>
 </g>
-<g transform="translate(0 132)">
-<rect x=".5" y=".5" width="493" height="89" rx="7" fill="#161b22" stroke="#30363d"/>
+<g transform="translate(0 131)">
+<rect x=".5" y=".5" width="493" height="124" rx="7" fill="#161b22" stroke="#30363d"/>
 <g transform="translate(19 16)" stroke="#91a8c3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="11" rx="1.5"/><path d="M5 18h7m-3-4v4"/><rect x="14" y="9" width="6" height="10" rx="1.5"/></g>
 <text x="51" y="34" font-size="17" font-weight="650" fill="#e6edf3">Desktop &amp; mobile</text>
 <path d="M19 46H474" stroke="#30363d"/>
 <text x="19" y="67" font-size="15" fill="#bec8d4">Electron · Swift · SwiftUI · React Native</text>
+<text x="19" y="89" font-size="15" fill="#bec8d4">NSIS · Windows DPAPI</text>
 </g>
-<g transform="translate(506 132)">
-<rect x=".5" y=".5" width="493" height="89" rx="7" fill="#161b22" stroke="#30363d"/>
+<g transform="translate(506 131)">
+<rect x=".5" y=".5" width="493" height="124" rx="7" fill="#161b22" stroke="#30363d"/>
 <g transform="translate(19 16)" stroke="#91a8c3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 2v17M10.5 3C7 0 4 3 4 6 0 7 0 12 4 13c-1 4 3 8 6.5 5m0-15C14 0 17 3 17 6c4 1 4 6 0 7 1 4-3 8-6.5 5M4 6l3 2M17 6l-3 2"/></g>
-<text x="51" y="34" font-size="17" font-weight="650" fill="#e6edf3">Artificial intelligence</text>
+<text x="51" y="34" font-size="17" font-weight="650" fill="#e6edf3">AI &amp; agent systems</text>
 <path d="M19 46H474" stroke="#30363d"/>
-<text x="19" y="67" font-size="15" fill="#bec8d4">AI agents · Local LLMs · RAG · OpenAI · Groq</text>
+<text x="19" y="67" font-size="15" fill="#bec8d4">AI agents · Local LLMs · RAG · Multi-agent systems</text>
+<text x="19" y="89" font-size="15" fill="#bec8d4">OpenAI · GPT · Claude · Groq · Qwen · Whisper</text>
+<text x="19" y="111" font-size="15" fill="#bec8d4">Agent orchestration · Local AI</text>
 </g>
-<g transform="translate(0 228)">
-<rect x=".5" y=".5" width="493" height="125" rx="7" fill="#161b22" stroke="#30363d"/>
+<g transform="translate(0 262)">
+<rect x=".5" y=".5" width="493" height="124" rx="7" fill="#161b22" stroke="#30363d"/>
 <g transform="translate(19 16)" stroke="#91a8c3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="10.5" cy="4" rx="9" ry="3"/><path d="M1.5 4v13c0 4 18 4 18 0V4M1.5 10.5c0 4 18 4 18 0"/></g>
 <text x="51" y="34" font-size="17" font-weight="650" fill="#e6edf3">Data &amp; databases</text>
 <path d="M19 46H474" stroke="#30363d"/>
 <text x="19" y="67" font-size="15" fill="#bec8d4">PostgreSQL · SQLite · MySQL · MariaDB</text>
 <text x="19" y="89" font-size="15" fill="#bec8d4">MongoDB · SQL Server · Firebase · Prisma · JSON</text>
+<text x="19" y="111" font-size="15" fill="#bec8d4">Oracle Database · PL/SQL · Elasticsearch</text>
 </g>
-<g transform="translate(506 228)">
-<rect x=".5" y=".5" width="493" height="125" rx="7" fill="#161b22" stroke="#30363d"/>
-<g transform="translate(19 16)" stroke="#91a8c3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 6 6-4 4-6-6M9 10l-7 7 3 3 7-7M14 12l5 5-2 2-5-5"/></g>
-<text x="51" y="34" font-size="17" font-weight="650" fill="#e6edf3">Infrastructure &amp; tools</text>
+<g transform="translate(506 262)">
+<rect x=".5" y=".5" width="493" height="124" rx="7" fill="#161b22" stroke="#30363d"/>
+<g transform="translate(19 16)" stroke="#91a8c3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 1 20 6.5v10L10.5 22 1 16.5v-10zM1 6.5 10.5 12 20 6.5M10.5 12v10"/></g>
+<text x="51" y="34" font-size="17" font-weight="650" fill="#e6edf3">Graphics &amp; simulation</text>
 <path d="M19 46H474" stroke="#30363d"/>
-<text x="19" y="67" font-size="15" fill="#bec8d4">Docker · AWS · Azure · Git · Vercel · GitHub Pages</text>
-<text x="19" y="89" font-size="15" fill="#bec8d4">npm · Yarn · Postman · Figma · Prettier</text>
-<text x="19" y="111" font-size="15" fill="#bec8d4">VS Code · NetBeans · Eclipse</text>
+<text x="19" y="67" font-size="15" fill="#bec8d4">WebGPU · WGSL · Web Audio API</text>
+<text x="19" y="89" font-size="15" fill="#bec8d4">GPU computing · Procedural generation</text>
+</g>
+<g transform="translate(0 393)">
+<rect x=".5" y=".5" width="493" height="102" rx="7" fill="#161b22" stroke="#30363d"/>
+<g transform="translate(19 16)" stroke="#91a8c3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="17" height="17" rx="2"/><path d="m6 10 3 3 6-7"/></g>
+<text x="51" y="34" font-size="17" font-weight="650" fill="#e6edf3">Automation &amp; testing</text>
+<path d="M19 46H474" stroke="#30363d"/>
+<text x="19" y="67" font-size="15" fill="#bec8d4">Playwright · GitHub Actions</text>
+<text x="19" y="89" font-size="15" fill="#bec8d4">Jest · Cypress · React Testing Library</text>
+</g>
+<g transform="translate(506 393)">
+<rect x=".5" y=".5" width="493" height="102" rx="7" fill="#161b22" stroke="#30363d"/>
+<g transform="translate(19 16)" stroke="#91a8c3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="2" width="7" height="7" rx="1"/><rect x="13" y="2" width="7" height="7" rx="1"/><rect x="1" y="13" width="7" height="7" rx="1"/><path d="M16.5 13v7M13 16.5h7"/></g>
+<text x="51" y="34" font-size="17" font-weight="650" fill="#e6edf3">Low-code &amp; enterprise</text>
+<path d="M19 46H474" stroke="#30363d"/>
+<text x="19" y="67" font-size="15" fill="#bec8d4">Oracle APEX · Sydle</text>
+</g>
+<g transform="translate(0 502)">
+<rect x=".5" y=".5" width="493" height="102" rx="7" fill="#161b22" stroke="#30363d"/>
+<g transform="translate(19 16)" stroke="#91a8c3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 17.5H16a4 4 0 0 0 .2-8 6 6 0 0 0-11.5 1 3.5 3.5 0 0 0 .8 7Z"/></g>
+<text x="51" y="34" font-size="17" font-weight="650" fill="#e6edf3">Infrastructure &amp; cloud</text>
+<path d="M19 46H474" stroke="#30363d"/>
+<text x="19" y="67" font-size="15" fill="#bec8d4">Docker · AWS · Azure · Git</text>
+<text x="19" y="89" font-size="15" fill="#bec8d4">Vercel · GitHub Pages</text>
+</g>
+<g transform="translate(506 502)">
+<rect x=".5" y=".5" width="493" height="102" rx="7" fill="#161b22" stroke="#30363d"/>
+<g transform="translate(19 16)" stroke="#91a8c3" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 6 6-4 4-6-6M9 10l-7 7 3 3 7-7M14 12l5 5-2 2-5-5"/></g>
+<text x="51" y="34" font-size="17" font-weight="650" fill="#e6edf3">Developer tools</text>
+<path d="M19 46H474" stroke="#30363d"/>
+<text x="19" y="67" font-size="15" fill="#bec8d4">npm · Yarn · Postman · Figma · Prettier</text>
+<text x="19" y="89" font-size="15" fill="#bec8d4">VS Code · NetBeans · Eclipse</text>
 </g>
 </g>
 </svg>

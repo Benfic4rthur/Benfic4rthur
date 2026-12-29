@@ -6,19 +6,23 @@ Brazil-based software engineer with 19+ years of experience. I build backend sys
 
 ## Technical expertise
 
-<img src="./assets/tech-stack-professional.svg?v=427205b7deb3" alt="Technical expertise, including backend, frontend, desktop and mobile, artificial intelligence, databases, infrastructure and tools. Expand the full list below for individual technologies." width="100%" />
+<img src="./assets/tech-stack-professional.svg?v=c65f6c515376" alt="Technical expertise across ten areas, including AI and agent systems, GPU graphics, automation and testing. Expand the full technology list below." width="100%" />
 
 <details>
 <summary>Full technology list</summary>
 
 | Area | Technologies |
 | :--- | :--- |
-| Backend | Java, Spring Boot, Node.js, Express, Python, C#, PHP, Delphi |
+| Backend & integrations | Java, Spring Boot, Node.js, Express, Python, C#, PHP, Delphi, Baileys, WPPConnect, WebSocket |
 | Frontend | React, Angular, Next.js, TypeScript, JavaScript, HTML5, CSS3, Sass, Tailwind, Bootstrap, jQuery, React Router, Styled Components, Ant Design |
-| Desktop & mobile | Electron, Swift, SwiftUI, React Native |
-| Artificial intelligence | AI agents, local LLMs, RAG, OpenAI, Groq |
-| Data & databases | PostgreSQL, SQLite, MySQL, MariaDB, MongoDB, SQL Server, Firebase, Prisma, JSON |
-| Infrastructure & tools | Docker, AWS, Azure, Git, Vercel, GitHub Pages, npm, Yarn, Postman, Figma, Prettier, VS Code, NetBeans, Eclipse |
+| Desktop & mobile | Electron, Swift, SwiftUI, React Native, NSIS, Windows DPAPI |
+| AI & agent systems | AI agents, Local LLMs, RAG, Multi-agent systems, OpenAI, GPT, Claude, Groq, Qwen, Whisper, Agent orchestration, Local AI |
+| Data & databases | PostgreSQL, SQLite, MySQL, MariaDB, MongoDB, SQL Server, Firebase, Prisma, JSON, Oracle Database, PL/SQL, Elasticsearch |
+| Graphics & simulation | WebGPU, WGSL, Web Audio API, GPU computing, Procedural generation |
+| Automation & testing | Playwright, GitHub Actions, Jest, Cypress, React Testing Library |
+| Low-code & enterprise | Oracle APEX, Sydle |
+| Infrastructure & cloud | Docker, AWS, Azure, Git, Vercel, GitHub Pages |
+| Developer tools | npm, Yarn, Postman, Figma, Prettier, VS Code, NetBeans, Eclipse |
 
 </details>
 

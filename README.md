@@ -1,26 +1,44 @@
-<div align="center">
+# Arthur Benfica Graff
 
-<img src="./assets/profile-hero.svg" alt="Arthur Benfica Graff, Software Engineer and Product Builder" width="100%" />
+**Software Engineer · Product Builder**
 
-</div>
+Brazil-based software engineer with 19+ years of experience. I build backend systems, full-stack applications, cross-platform products and AI-powered tools, with a focus on practical engineering and maintainability.
 
-Software engineer with 19+ years of experience building practical software, scalable applications and AI-powered tools. I focus on backend and full-stack engineering, cross-platform products, agent orchestration and local language models.
+[Portfolio](https://allm4.com/) · [LinkedIn](https://www.linkedin.com/in/benfic4rthur/) · [Repositories](https://github.com/Benfic4rthur?tab=repositories)
 
-[Portfolio](https://allm4.com/) · [LinkedIn](https://www.linkedin.com/in/benfic4rthur/) · [Public repositories](https://github.com/Benfic4rthur?tab=repositories)
+## Selected projects
 
-<div align="center">
+<!-- PROFILE_PROJECTS_START -->
 
-<img src="./assets/profile-stats.svg?v=a99ee7284a29" alt="Public GitHub account statistics" width="100%" />
+### [TunaBot](https://github.com/Benfic4rthur/tunabot)
 
-<a href="https://github.com/Benfic4rthur">
-  <img src="./assets/contributions-grid-v6.svg?v=9c0f7362b2f6" alt="Animated GitHub contribution activity" width="100%" />
-</a>
+Multi-agent coding desktop app with configurable GPT, Claude and Antigravity workflows.
 
-<img src="https://komarev.com/ghpvc/?username=Benfic4rthur&label=PROFILE%20VIEWS&style=flat-square&color=238636&base=23300" alt="Profile views" />
+TypeScript · React · AI Agents · 0 stars · 0 forks
 
-<img src="./assets/tech-stack-professional.svg" alt="Technology stack: backend, frontend, desktop and mobile, AI and data, infrastructure" width="100%" />
+### [Eclipse Protocol](https://github.com/Benfic4rthur/eclipse-protocol)
 
-</div>
+First-person orbital exploration and horror in a single HTML file, built using WebGPU.
+
+HTML · WebGPU · Game · 0 stars · 0 forks
+
+### [easyRenderCreate](https://github.com/Benfic4rthur/easyRenderCreate)
+
+Agent skill for generating prompts for code-only scenes, games and videos.
+
+AI Skills · WebGPU · Prompts · 2 stars · 0 forks
+
+<!-- PROFILE_PROJECTS_END -->
+
+## Technical expertise
+
+| Area | Technologies |
+| :--- | :--- |
+| Backend | Java, Spring Boot, Node.js, Python, C#, PHP, Delphi |
+| Frontend | React, Angular, TypeScript, Next.js, JavaScript, HTML, CSS, Tailwind |
+| Desktop & mobile | Electron, Swift, SwiftUI, React Native |
+| Artificial intelligence | AI agents, local LLMs, RAG, OpenAI, Groq |
+| Data & infrastructure | PostgreSQL, SQLite, MongoDB, Docker, AWS, Azure, Git |
 
 <details>
 <summary>Additional technologies and tools</summary>
@@ -29,22 +47,20 @@ MariaDB, MySQL, Firebase, Prisma, SQL Server, jQuery, Bootstrap, Sass, React Rou
 
 </details>
 
-## Featured projects
+## GitHub activity
 
-<!-- PROFILE_PROJECTS_START -->
-<div align="center">
+<!-- PROFILE_STATS_START -->
 
-<a href="https://github.com/Benfic4rthur/tunabot"><img src="./assets/project-profile-tunabot.svg?v=b5bdfc52303f" alt="TunaBot: Multi-agent coding desktop app with configurable GPT, Claude and Antigravity workflows. (0 stars, 0 forks)" width="260" /></a>
-<a href="https://github.com/Benfic4rthur/eclipse-protocol"><img src="./assets/project-profile-eclipse-protocol.svg?v=c01ab9ca5b87" alt="Eclipse Protocol: First-person orbital exploration and horror in a single HTML file, built using WebGPU. (0 stars, 0 forks)" width="260" /></a>
-<a href="https://github.com/Benfic4rthur/easyRenderCreate"><img src="./assets/project-profile-easyrendercreate.svg?v=5124bf719ce9" alt="easyRenderCreate: Agent skill for generating prompts for code-only scenes, games and videos. (2 stars, 0 forks)" width="260" /></a>
+**95** public repositories · **44** followers · **12** starred repositories
 
-</div>
-<!-- PROFILE_PROJECTS_END -->
+<!-- PROFILE_STATS_END -->
 
-<div align="center">
-
-<a href="https://github.com/Benfic4rthur?tab=repositories">
-  <img src="./assets/profile-header-v8.svg?v=0399a69ef107" alt="Animated carousel of recently updated public repositories" width="100%" />
+<a href="https://github.com/Benfic4rthur">
+  <img src="./assets/contributions-grid-v6.svg?v=e68679777fcd" alt="GitHub contribution activity over the last 12 months" width="100%" />
 </a>
 
-</div>
+<a href="https://github.com/Benfic4rthur?tab=repositories">
+  <img src="./assets/profile-header-v8.svg?v=dc56bc99a02d" alt="Recently updated public repositories" width="100%" />
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=Benfic4rthur&label=PROFILE%20VIEWS&style=flat-square&color=57606a&base=23300" alt="Profile views" />

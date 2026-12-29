@@ -73,11 +73,11 @@ const peakDay = days.reduce((best, day) => (
 const latestDay = days.at(-1) || { contributionCount: 0, date: '' };
 
 const width = 1000;
-const height = 330;
+const height = 282;
 const cell = 14;
 const left = 58;
 const right = 30;
-const top = 160;
+const top = 112;
 const step = (width - left - right - cell) / Math.max(1, weeks.length - 1);
 
 const levelColor = {
@@ -100,7 +100,7 @@ for (let x = 0; x < weeks.length; x += 1) {
 
     cells.push(`<g>
   <title>${escapeXml(title)}</title>
-  <rect x="${px}" y="${py}" width="${cell}" height="${cell}" rx="2" fill="${fill}" stroke="#080e18" stroke-width=".6">
+  <rect x="${px}" y="${py}" width="${cell}" height="${cell}" rx="2" fill="${fill}" stroke="#0d1117" stroke-width=".6">
     <animate attributeName="opacity" from="0" to="1" dur=".45s" begin="${(x * 0.012 + y * 0.008).toFixed(3)}s" fill="freeze" />
   </rect>
 </g>`);
@@ -145,45 +145,37 @@ const legendSquares = legendColors.map((fill, index) =>
 ).join('\n');
 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="GitHub contribution activity for ${escapeXml(login)}">
-<defs>
-  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#39d353"/>
-    <stop offset=".55" stop-color="#58a6ff"/>
-    <stop offset="1" stop-color="#a371f7"/>
-  </linearGradient>
-</defs>
 <style>
-  .bg { fill:#080e18; stroke:#344159; }
-  .title { fill:#f1f5f9; font:700 23px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif; }
-  .subtitle { fill:#b3c0d4; font:14px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif; }
-  .statValue { fill:#f1f5f9; font:700 26px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif; }
-  .statLabel { fill:#a1b2c8; font:11px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; letter-spacing:.55px; }
-  .axis { fill:#a1b2c8; font:12px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif; }
-  .live { fill:#7ee787; font:700 10px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; letter-spacing:.7px; }
+  .bg { fill:#0d1117; stroke:#30363d; }
+  .title { fill:#e6edf3; font:600 19px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif; }
+  .subtitle { fill:#8b949e; font:14px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif; }
+  .statValue { fill:#e6edf3; font:600 23px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif; }
+  .statLabel { fill:#9da7b3; font:12px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif; }
+  .axis { fill:#9da7b3; font:12px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif; }
+  .live { fill:#9da7b3; font:11px -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif; }
 </style>
 
-<rect class="bg" x=".5" y=".5" width="${width - 1}" height="${height - 1}" rx="14"/>
-<rect x="20" y="18" width="112" height="3" rx="2" fill="url(#accent)"/>
-<text x="20" y="45" class="title">Contribution activity</text>
-<text x="20" y="68" class="subtitle">Daily activity across the last 12 months</text>
+<rect class="bg" x=".5" y=".5" width="${width - 1}" height="${height - 1}" rx="6"/>
+<text x="20" y="27" class="title">Contribution activity</text>
 
-<circle cx="${width - 145}" cy="27" r="4" fill="#39d353">
+
+<circle cx="${width - 95}" cy="23" r="3" fill="#8b949e">
   <animate attributeName="opacity" values="1;.35;1" dur="1.8s" repeatCount="indefinite"/>
 </circle>
-<text x="${width - 133}" y="30" class="live">UPDATED DAILY</text>
+<text x="${width - 84}" y="27" class="live">Updated daily</text>
 
-<g transform="translate(20 85)">
+<g transform="translate(20 39)">
   <text x="0" y="24" class="statValue">${escapeXml(totalLabel)}</text>
-  <text x="0" y="43" class="statLabel">12 MONTH TOTAL</text>
+  <text x="0" y="43" class="statLabel">12-month total</text>
 
   <text x="248" y="24" class="statValue">${activeDays}</text>
-  <text x="248" y="43" class="statLabel">ACTIVE DAYS</text>
+  <text x="248" y="43" class="statLabel">Active days</text>
 
   <text x="485" y="24" class="statValue">${escapeXml(peakLabel)}</text>
-  <text x="485" y="43" class="statLabel">PEAK · ${escapeXml(peakDate)}</text>
+  <text x="485" y="43" class="statLabel">Peak · ${escapeXml(peakDate)}</text>
 
   <text x="735" y="24" class="statValue">${escapeXml(latestLabel)}</text>
-  <text x="735" y="43" class="statLabel">LATEST · ${escapeXml(latestDate)}</text>
+  <text x="735" y="43" class="statLabel">Latest · ${escapeXml(latestDate)}</text>
 </g>
 
 ${monthLabels.join('\n')}
@@ -216,20 +208,25 @@ const statValues = [
 if (statValues.some(([, value]) => !Number.isInteger(value) || value < 0)) {
   throw new Error('GitHub profile statistics are incomplete');
 }
-const statColors = ['#a78bfa', '#38bdf8', '#34d399', '#fbbf24'];
-const statsSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="106" viewBox="0 0 1000 106" role="img" aria-label="GitHub profile statistics">
-<defs><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#121b2c"/><stop offset="1" stop-color="#080e18"/></linearGradient></defs>
+const statsSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="88" viewBox="0 0 1000 88" role="img" aria-label="GitHub profile statistics">
+<rect x=".5" y=".5" width="999" height="87" rx="6" fill="#0d1117" stroke="#30363d"/>
 <g font-family="system-ui,Segoe UI,Arial,sans-serif">
-${statValues.map(([label, value], i) => `<g transform="translate(${i * 253} 1)"><rect width="240" height="104" rx="12" fill="url(#panel)" stroke="${statColors[i]}" stroke-opacity=".6"/><rect x="16" y="19" width="4" height="34" rx="2" fill="${statColors[i]}"/><text x="31" y="49" font-size="30" font-weight="750" fill="#f1f5f9">${number.format(value)}</text><text x="16" y="79" font-size="12" font-weight="650" fill="#b7c6dc">${label}</text></g>`).join('\n')}
+${statValues.map(([label, value], i) => `<g transform="translate(${i * 250} 0)">${i ? '<line x1="0" y1="20" x2="0" y2="68" stroke="#30363d"/>' : ''}<text x="125" y="40" text-anchor="middle" font-size="25" font-weight="600" fill="#e6edf3">${number.format(value)}</text><text x="125" y="61" text-anchor="middle" font-size="12" fill="#9da7b3">${label}</text></g>`).join('\n')}
 </g></svg>\n`;
 fs.writeFileSync('assets/profile-stats.svg', statsSvg, 'utf8');
 
 const readmePath = path.resolve('README.md');
 if (fs.existsSync(readmePath)) {
   let readme = fs.readFileSync(readmePath, 'utf8');
-  const updated = readme
+  let updated = readme
     .replace(/(\.\/assets\/contributions-grid-v6\.svg)(?:\?v=[^" ]+)?/g, '$1?v=' + createHash('sha256').update(svg).digest('hex').slice(0, 12))
     .replace(/(\.\/assets\/profile-stats\.svg)(?:\?v=[^" ]+)?/g, '$1?v=' + createHash('sha256').update(statsSvg).digest('hex').slice(0, 12));
+  const start = '<!-- PROFILE_STATS_START -->';
+  const end = '<!-- PROFILE_STATS_END -->';
+  if (updated.includes(start) && updated.includes(end)) {
+    const statsText = `**${number.format(statValues[0][1])}** public repositories · **${number.format(statValues[1][1])}** followers · **${number.format(statValues[2][1])}** starred repositories`;
+    updated = updated.slice(0, updated.indexOf(start) + start.length) + '\n\n' + statsText + '\n\n' + updated.slice(updated.indexOf(end));
+  }
   if (updated !== readme) fs.writeFileSync(readmePath, updated, 'utf8');
 }
 console.log(`Generated ${output} with ${calendar.totalContributions} contributions.`);

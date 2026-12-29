@@ -1,81 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="146" viewBox="0 0 1000 146" role="img" aria-label="Recently updated public repositories">
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0d1524"/><stop offset="1" stop-color="#080e18"/></linearGradient></defs>
-<rect x=".5" y=".5" width="999" height="145" rx="15" fill="url(#bg)" stroke="#344159"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="106" viewBox="0 0 1000 106" role="img" aria-label="Recently updated public repositories">
+<rect x=".5" y=".5" width="999" height="105" rx="6" fill="#0d1117" stroke="#30363d"/>
 <g font-family="system-ui,Segoe UI,Arial,sans-serif">
-<circle cx="32" cy="32" r="4" fill="#34d399"><animate attributeName="opacity" values="1;.35;1" dur="1.8s" repeatCount="indefinite"/></circle>
-<text x="45" y="39" font-size="22" font-weight="700" fill="#f1f5f9">Recently updated</text>
-<text x="30" y="67" font-size="15" fill="#aab9cd">Latest public repository activity</text>
-<text x="30" y="106" font-size="14" fill="#38bdf8">Browse all repositories →</text>
+<text x="20" y="40" font-size="19" font-weight="600" fill="#e6edf3">Recently updated</text>
+<text x="20" y="64" font-size="14" fill="#9da7b3">Latest public repository activity</text>
 </g>
-<svg x="416" y="0" width="565" height="146" viewBox="0 24 330 85" overflow="hidden">
+<line x1="403" x2="403" y1="18" y2="88" stroke="#30363d"/>
+<svg x="415" y="0" width="575" height="106" viewBox="0 24 330 85" overflow="hidden">
 <!-- FEATURED_REPOS_START -->
       <g transform="translate(14 38)">
         <animateTransform attributeName="transform" type="translate"
           values="14 140;14 140;14 38;14 38;14 -68;14 -68"
-          keyTimes="0.0000;0.0100;0.0233;0.1733;0.1933;1.0000" dur="15s" begin="-0.5999999999999996s" repeatCount="indefinite"/>
+          keyTimes="0.0000;0.0100;0.0233;0.1733;0.1933;1.0000" dur="15s" begin="-0.60s" repeatCount="indefinite"/>
         <animate attributeName="opacity"
           values="0;0;1;1;0;0"
-          keyTimes="0.0000;0.0100;0.0233;0.1733;0.1933;1.0000" dur="15s" begin="-0.5999999999999996s" repeatCount="indefinite"/>
-        <rect width="302" height="58" rx="11" fill="#161b22" stroke="#39d353" stroke-opacity=".58"/>
-        <circle cx="18" cy="19" r="4" fill="#39d353"/>
+          keyTimes="0.0000;0.0100;0.0233;0.1733;0.1933;1.0000" dur="15s" begin="-0.60s" repeatCount="indefinite"/>
+        <rect width="302" height="58" rx="11" fill="#161b22" stroke="#8b949e" stroke-opacity=".58"/>
+        <circle cx="18" cy="19" r="4" fill="#8b949e"/>
         <text x="31" y="23" fill="#f0f6fc" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="800">tunabot</text>
-        <text x="286" y="21" text-anchor="end" fill="#39d353" font-size="8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">CORE APP</text>
+        <text x="286" y="21" text-anchor="end" fill="#8b949e" font-size="8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">CORE APP</text>
         <text x="18" y="44" fill="#8b949e" font-size="9" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">MULTI-AGENT CODING DESKTOP APP</text>
       </g>
 
       <g transform="translate(14 140)">
         <animateTransform attributeName="transform" type="translate"
           values="14 140;14 140;14 38;14 38;14 -68;14 -68"
-          keyTimes="0.0000;0.0100;0.0233;0.1733;0.1933;1.0000" dur="15s" begin="-12.6s" repeatCount="indefinite"/>
+          keyTimes="0.0000;0.0100;0.0233;0.1733;0.1933;1.0000" dur="15s" begin="-12.60s" repeatCount="indefinite"/>
         <animate attributeName="opacity"
           values="0;0;1;1;0;0"
-          keyTimes="0.0000;0.0100;0.0233;0.1733;0.1933;1.0000" dur="15s" begin="-12.6s" repeatCount="indefinite"/>
-        <rect width="302" height="58" rx="11" fill="#161b22" stroke="#58a6ff" stroke-opacity=".58"/>
-        <circle cx="18" cy="19" r="4" fill="#58a6ff"/>
+          keyTimes="0.0000;0.0100;0.0233;0.1733;0.1933;1.0000" dur="15s" begin="-12.60s" repeatCount="indefinite"/>
+        <rect width="302" height="58" rx="11" fill="#161b22" stroke="#8b949e" stroke-opacity=".58"/>
+        <circle cx="18" cy="19" r="4" fill="#8b949e"/>
         <text x="31" y="23" fill="#f0f6fc" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="800">Allm4-site</text>
-        <text x="286" y="21" text-anchor="end" fill="#58a6ff" font-size="8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">WEB</text>
+        <text x="286" y="21" text-anchor="end" fill="#8b949e" font-size="8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">WEB</text>
         <text x="18" y="44" fill="#8b949e" font-size="9" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">PRODUCT SITE · RECENTLY ACTIVE</text>
       </g>
 
       <g transform="translate(14 140)">
         <animateTransform attributeName="transform" type="translate"
           values="14 140;14 140;14 38;14 38;14 -68;14 -68"
-          keyTimes="0.0000;0.0100;0.0233;0.1733;0.1933;1.0000" dur="15s" begin="-9.6s" repeatCount="indefinite"/>
+          keyTimes="0.0000;0.0100;0.0233;0.1733;0.1933;1.0000" dur="15s" begin="-9.60s" repeatCount="indefinite"/>
         <animate attributeName="opacity"
           values="0;0;1;1;0;0"
-          keyTimes="0.0000;0.0100;0.0233;0.1733;0.1933;1.0000" dur="15s" begin="-9.6s" repeatCount="indefinite"/>
-        <rect width="302" height="58" rx="11" fill="#161b22" stroke="#a371f7" stroke-opacity=".58"/>
-        <circle cx="18" cy="19" r="4" fill="#a371f7"/>
+          keyTimes="0.0000;0.0100;0.0233;0.1733;0.1933;1.0000" dur="15s" begin="-9.60s" repeatCount="indefinite"/>
+        <rect width="302" height="58" rx="11" fill="#161b22" stroke="#8b949e" stroke-opacity=".58"/>
+        <circle cx="18" cy="19" r="4" fill="#8b949e"/>
         <text x="31" y="23" fill="#f0f6fc" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="800">busca-vagas</text>
-        <text x="286" y="21" text-anchor="end" fill="#a371f7" font-size="8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">TYPESCRIPT</text>
+        <text x="286" y="21" text-anchor="end" fill="#8b949e" font-size="8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">TYPESCRIPT</text>
         <text x="18" y="44" fill="#8b949e" font-size="9" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">TYPESCRIPT · RECENTLY ACTIVE</text>
       </g>
 
       <g transform="translate(14 140)">
         <animateTransform attributeName="transform" type="translate"
           values="14 140;14 140;14 38;14 38;14 -68;14 -68"
-          keyTimes="0.0000;0.0100;0.0233;0.1733;0.1933;1.0000" dur="15s" begin="-6.6s" repeatCount="indefinite"/>
+          keyTimes="0.0000;0.0100;0.0233;0.1733;0.1933;1.0000" dur="15s" begin="-6.60s" repeatCount="indefinite"/>
         <animate attributeName="opacity"
           values="0;0;1;1;0;0"
-          keyTimes="0.0000;0.0100;0.0233;0.1733;0.1933;1.0000" dur="15s" begin="-6.6s" repeatCount="indefinite"/>
-        <rect width="302" height="58" rx="11" fill="#161b22" stroke="#f0883e" stroke-opacity=".58"/>
-        <circle cx="18" cy="19" r="4" fill="#f0883e"/>
+          keyTimes="0.0000;0.0100;0.0233;0.1733;0.1933;1.0000" dur="15s" begin="-6.60s" repeatCount="indefinite"/>
+        <rect width="302" height="58" rx="11" fill="#161b22" stroke="#8b949e" stroke-opacity=".58"/>
+        <circle cx="18" cy="19" r="4" fill="#8b949e"/>
         <text x="31" y="23" fill="#f0f6fc" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="800">eclipse-protocol</text>
-        <text x="286" y="21" text-anchor="end" fill="#f0883e" font-size="8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">HTML</text>
+        <text x="286" y="21" text-anchor="end" fill="#8b949e" font-size="8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">HTML</text>
         <text x="18" y="44" fill="#8b949e" font-size="9" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">WEBGPU ORBITAL EXPLORATION GAME</text>
       </g>
 
       <g transform="translate(14 140)">
         <animateTransform attributeName="transform" type="translate"
           values="14 140;14 140;14 38;14 38;14 -68;14 -68"
-          keyTimes="0.0000;0.0100;0.0233;0.1733;0.1933;1.0000" dur="15s" begin="-3.6s" repeatCount="indefinite"/>
+          keyTimes="0.0000;0.0100;0.0233;0.1733;0.1933;1.0000" dur="15s" begin="-3.60s" repeatCount="indefinite"/>
         <animate attributeName="opacity"
           values="0;0;1;1;0;0"
-          keyTimes="0.0000;0.0100;0.0233;0.1733;0.1933;1.0000" dur="15s" begin="-3.6s" repeatCount="indefinite"/>
-        <rect width="302" height="58" rx="11" fill="#161b22" stroke="#79c0ff" stroke-opacity=".58"/>
-        <circle cx="18" cy="19" r="4" fill="#79c0ff"/>
+          keyTimes="0.0000;0.0100;0.0233;0.1733;0.1933;1.0000" dur="15s" begin="-3.60s" repeatCount="indefinite"/>
+        <rect width="302" height="58" rx="11" fill="#161b22" stroke="#8b949e" stroke-opacity=".58"/>
+        <circle cx="18" cy="19" r="4" fill="#8b949e"/>
         <text x="31" y="23" fill="#f0f6fc" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="800">CanalNonGrato</text>
-        <text x="286" y="21" text-anchor="end" fill="#79c0ff" font-size="8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">CORE APP</text>
+        <text x="286" y="21" text-anchor="end" fill="#8b949e" font-size="8" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700">CORE APP</text>
         <text x="18" y="44" fill="#8b949e" font-size="9" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">YOUTUBE CHANNEL BLOCKER EXTENSION</text>
       </g>
       <!-- FEATURED_REPOS_END -->

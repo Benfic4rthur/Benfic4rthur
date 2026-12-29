@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="218" viewBox="0 0 1000 218" role="img" aria-labelledby="title desc">
+<title id="title">Arthur Benfica Graff | Software Engineer and Product Builder</title>
+<desc id="desc">Software engineering, AI and AI agents, full stack development, cross-platform applications.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#060b14"/><stop offset=".58" stop-color="#101326"/><stop offset="1" stop-color="#15152d"/></linearGradient>
+ <linearGradient id="neon"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+ <radialGradient id="planet" cx=".36" cy=".08" r=".82"><stop stop-color="#265da7"/><stop offset=".22" stop-color="#173259"/><stop offset=".55" stop-color="#0c1930"/><stop offset="1" stop-color="#060b14"/></radialGradient>
+ <linearGradient id="rim"><stop stop-color="#0a1a35" stop-opacity="0"/><stop offset=".55" stop-color="#38bdf8"/><stop offset=".82" stop-color="#9cc9ff"/><stop offset="1" stop-color="#a78bfa" stop-opacity=".3"/></linearGradient>
+ <radialGradient id="nebula"><stop stop-color="#5143ba" stop-opacity=".45"/><stop offset="1" stop-color="#5143ba" stop-opacity="0"/></radialGradient>
+ <linearGradient id="fade"><stop stop-color="#060b14"/><stop offset=".58" stop-color="#060b14" stop-opacity=".9"/><stop offset="1" stop-color="#060b14" stop-opacity="0"/></linearGradient>
+ <clipPath id="clip"><rect x="1" y="1" width="998" height="216" rx="15"/></clipPath>
+ <filter id="glow"><feGaussianBlur stdDeviation="4"/></filter>
+ <pattern id="stars" width="139" height="97" patternUnits="userSpaceOnUse"><g fill="#a5caff"><circle cx="11" cy="14" r=".6"/><circle cx="62" cy="36" r="1" opacity=".7"/><circle cx="91" cy="7" r=".6"/><circle cx="32" cy="75" r=".8"/><circle cx="124" cy="63" r=".5"/><circle cx="110" cy="23" r=".8"/><circle cx="72" cy="92" r=".7"/></g></pattern>
+</defs>
+<g clip-path="url(#clip)">
+ <rect width="1000" height="218" fill="url(#bg)"/>
+ <ellipse cx="846" cy="49" rx="230" ry="146" fill="url(#nebula)"/>
+ <rect x="460" width="540" height="218" fill="url(#stars)" opacity=".8"/>
+ <ellipse cx="855" cy="316" rx="341" ry="250" fill="url(#planet)" stroke="url(#rim)" stroke-width="8" opacity=".9"/>
+ <ellipse cx="855" cy="316" rx="341" ry="250" fill="none" stroke="url(#rim)" stroke-width="13" filter="url(#glow)" opacity=".64"/>
+ <ellipse cx="855" cy="316" rx="341" ry="250" fill="none" stroke="url(#rim)" stroke-width="2"/>
+ <g fill="none" stroke="#4e79ba" opacity=".19"><path d="M570 163Q740 94 923 114T1100 210"/><path d="M641 188Q729 127 809 151T1018 143"/><path d="M667 110Q792 90 866 130T1010 126"/></g>
+ <path d="M590 186l90-38 58 28 53-29 55 14 51-35 39 39 64-35v88H590Z" fill="#080c18" opacity=".85"/>
+ <rect width="800" height="218" fill="url(#fade)"/>
+ <g transform="translate(41 31)" fill="none" stroke="url(#neon)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 7 1 23l16 16M49 7l16 16-16 16M39 2 26 44"/></g>
+ <text x="124" y="61" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="35" font-weight="750" fill="#f4f7ff">Arthur Benfica Graff</text>
+ <text x="125" y="88" font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="20" font-weight="500" fill="#cbd5e8">Software Engineer &amp; Product Builder</text>
+ <rect x="125" y="103" width="408" height="2" rx="1" fill="url(#neon)"/>
+ <g font-family="system-ui,Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" fill="#e6edf7">
+  <path d="M45 147h27v18H45zm8 26h11m-6-8v8" fill="none" stroke="#57bfff" stroke-width="2.2" stroke-linejoin="round"/>
+  <text x="84" y="154">Software</text><text x="84" y="173">Engineering</text>
+  <path d="M249 142v32m-10-30q-11 1-8 13-9 4-3 12 7 6 13 0m16-25q11 1 8 13 9 4 3 12-7 6-13 0" fill="none" stroke="#a78bfa" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="282" y="154">Artificial Intelligence</text><text x="282" y="173">&amp; AI Agents</text>
+  <g fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linejoin="round"><path d="M477 144l15 8-15 8-15-8z"/><path d="m462 158 15 8 15-8m-30 6 15 8 15-8"/></g>
+  <text x="508" y="154">Full Stack</text><text x="508" y="173">Development</text>
+  <g fill="none" stroke="#a78bfa" stroke-width="2.2" stroke-linejoin="round"><path d="M686 146h29v19h-29zm-5 24 5-5h29l5 5z"/></g>
+  <text x="730" y="154">Desktop &amp;</text><text x="730" y="173">Cross-Platform Apps</text>
+ </g>
+ <g stroke="#39465d" stroke-width="1"><path d="M210 141v35M443 141v35M665 141v35"/></g>
+</g>
+<rect x=".5" y=".5" width="999" height="217" rx="15" fill="none" stroke="#344159"/>
+</svg>

@@ -19,7 +19,7 @@
 <text x="916" y="27" class="live">Updated daily</text>
 
 <g transform="translate(20 39)">
-  <text x="0" y="24" class="statValue">4,782</text>
+  <text x="0" y="24" class="statValue">4,789</text>
   <text x="0" y="43" class="statLabel">12-month total</text>
 
   <text x="248" y="24" class="statValue">94</text>
@@ -28,7 +28,7 @@
   <text x="485" y="24" class="statValue">469</text>
   <text x="485" y="43" class="statLabel">Peak · Sep 18</text>
 
-  <text x="735" y="24" class="statValue">2</text>
+  <text x="735" y="24" class="statValue">9</text>
   <text x="735" y="43" class="statLabel">Latest · Dec 29</text>
 </g>
 
@@ -2246,7 +2246,7 @@
   </rect>
 </g>
 <g>
-  <title>2 contributions on 2026-12-29</title>
+  <title>9 contributions on 2026-12-29</title>
   <rect x="956" y="146.53846153846155" width="14" height="14" rx="2" fill="#0e4429" stroke="#0d1117" stroke-width=".6">
     <animate attributeName="opacity" from="0" to="1" dur=".45s" begin="0.640s" fill="freeze" />
   </rect>

@@ -7,19 +7,20 @@ const svgPath = 'assets/profile-header-v8.svg';
 const readmePath = 'README.md';
 const startMarker = '<!-- FEATURED_REPOS_START -->';
 const endMarker = '<!-- FEATURED_REPOS_END -->';
-const colors = ['#39d353', '#58a6ff', '#a371f7', '#f0883e', '#79c0ff'];
+const colors = ['#8b949e'];
 
 if (!inputPath) throw new Error('Repository JSON input path is required.');
 
-const repos = JSON.parse(fs.readFileSync(inputPath, 'utf8'))
+const allRepos = JSON.parse(fs.readFileSync(inputPath, 'utf8')).flat()
   .filter((repo) =>
     repo.owner?.login?.toLowerCase() === user.toLowerCase() &&
+    repo.private === false && repo.visibility === 'public' &&
     !repo.archived &&
     !repo.fork &&
     repo.name.toLowerCase() !== user.toLowerCase()
   )
-  .sort((a, b) => new Date(b.pushed_at || 0) - new Date(a.pushed_at || 0))
-  .slice(0, 5);
+  .sort((a, b) => new Date(b.pushed_at || 0) - new Date(a.pushed_at || 0));
+const repos = allRepos.slice(0, 5);
 
 if (!repos.length) throw new Error('No eligible repositories found.');
 
@@ -46,7 +47,13 @@ const tag = (repo) => {
 };
 
 const detail = (repo) => {
-  if (repo.description?.trim()) return cut(repo.description.toUpperCase(), 43);
+  const descriptions = {
+    tunabot: 'MULTI-AGENT CODING DESKTOP APP',
+    'eclipse-protocol': 'WEBGPU ORBITAL EXPLORATION GAME',
+    canalnongrato: 'YOUTUBE CHANNEL BLOCKER EXTENSION',
+    easyrendercreate: 'CODE-ONLY CREATIVE PROMPT SKILL'
+  };
+  if (descriptions[repo.name.toLowerCase()]) return descriptions[repo.name.toLowerCase()];
   const name = repo.name.toLowerCase();
   if (name.includes('release')) return 'BUILDS · DOWNLOADS · DISTRIBUTION';
   if (name.includes('admin')) return 'ADMIN · OPERATIONS · RECENTLY ACTIVE';
@@ -57,16 +64,19 @@ const detail = (repo) => {
 
 const card = (repo, index) => {
   const color = colors[index % colors.length];
-  const delay = index === 0 ? '0s' : '-' + (index * 3) + 's';
+  const duration = repos.length * 3;
+  const delay = '-' + ((duration - index * 3 + 0.6) % duration).toFixed(2) + 's';
+  const timing = [0, .15, .35, 2.6, 2.9, duration].map(t => (t / duration).toFixed(4)).join(';');
+  const first = index === 0;
 
   return [
-    '      <g transform="translate(14 140)">',
+    '      <g transform="translate(14 ' + (first ? '38' : '140') + ')">',
     '        <animateTransform attributeName="transform" type="translate"',
     '          values="14 140;14 140;14 38;14 38;14 -68;14 -68"',
-    '          keyTimes="0;.05;.12;.27;.34;1" dur="15s" begin="' + delay + '" repeatCount="indefinite"/>',
+    '          keyTimes="' + timing + '" dur="' + duration + 's" begin="' + delay + '" repeatCount="indefinite"/>',
     '        <animate attributeName="opacity"',
     '          values="0;0;1;1;0;0"',
-    '          keyTimes="0;.05;.12;.27;.34;1" dur="15s" begin="' + delay + '" repeatCount="indefinite"/>',
+    '          keyTimes="' + timing + '" dur="' + duration + 's" begin="' + delay + '" repeatCount="indefinite"/>',
     '        <rect width="302" height="58" rx="11" fill="#161b22" stroke="' + color + '" stroke-opacity=".58"/>',
     '        <circle cx="18" cy="19" r="4" fill="' + color + '"/>',
     '        <text x="31" y="23" fill="#f0f6fc" font-size="14" font-family="-apple-system,BlinkMacSystemFont,\'Segoe UI\',Helvetica,Arial,sans-serif" font-weight="800">' + xml(cut(repo.name, 28)) + '</text>',
@@ -90,10 +100,71 @@ fs.writeFileSync(svgPath, nextSvg);
 
 const hash = crypto.createHash('sha1').update(nextSvg).digest('hex').slice(0, 12);
 const readme = fs.readFileSync(readmePath, 'utf8');
-const nextReadme = readme.replace(
-  /profile-header-v8\.svg(?:\?v=[^"' )]+)?/g,
-  'profile-header-v8.svg?v=' + hash
+let nextReadme = readme.replace(
+  /(\.\/assets\/profile-header-v8\.svg)(?:\?v=[^" ]+)?/g,
+  '$1?v=' + hash
 );
-fs.writeFileSync(readmePath, nextReadme);
 
-console.log('Featured repositories: ' + repos.map((repo) => repo.name).join(', '));
+// Curated projects are separate from the automatically rotating recent repositories.
+// Only public, non-archived repositories returned by the GitHub API may be featured.
+const featured = [
+  { name: 'tunabot', display: 'TunaBot', color: '#8b949e', icon: 'cube',
+    lines: ['Multi-agent coding desktop app', 'with configurable GPT, Claude', 'and Antigravity workflows.'],
+    tags: ['TypeScript', 'React', 'AI Agents'] },
+  { name: 'eclipse-protocol', display: 'Eclipse Protocol', color: '#8b949e', icon: 'orbit',
+    lines: ['First-person orbital exploration', 'and horror in a single HTML file,', 'built using WebGPU.'],
+    tags: ['HTML', 'WebGPU', 'Game'] },
+  { name: 'easyRenderCreate', display: 'easyRenderCreate', color: '#8b949e', icon: 'code',
+    lines: ['Agent skill for generating prompts', 'for code-only scenes, games', 'and videos.'],
+    tags: ['AI Skills', 'WebGPU', 'Prompts'] }
+];
+
+function projectSvg(project, repo) {
+  if (![repo.stargazers_count, repo.forks_count].every(n => Number.isInteger(n) && n >= 0)) {
+    throw new Error('Missing repository statistics for ' + repo.name);
+  }
+  const icons = {
+    cube: '<path d="M15 1 28 8v15l-13 7-13-7V8zM2 8l13 7 13-7M15 15v15"/>',
+    orbit: '<circle cx="15" cy="15" r="11"/><ellipse cx="15" cy="15" rx="17" ry="6" transform="rotate(-32 15 15)"/>',
+    code: '<path d="m10 5-8 10 8 10m10-20 8 10-8 10m-3-23-4 26"/>'
+  };
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="320" height="205" viewBox="0 0 320 205" role="img" aria-label="${xml(project.display)}: ${repo.stargazers_count} stars, ${repo.forks_count} forks">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#161b22"/><stop offset="1" stop-color="#0d1117"/></linearGradient></defs>
+<rect x=".5" y=".5" width="319" height="204" rx="13" fill="url(#bg)" stroke="${project.color}"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif">
+<g transform="translate(18 18)" fill="none" stroke="${project.color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">${icons[project.icon]}</g>
+<text x="58" y="39" font-size="19" font-weight="750" fill="#f1f5f9">${xml(project.display)}</text>
+${project.lines.map((line, i) => `<text x="18" y="${71+i*19}" font-size="14" fill="#d6e0ee">${xml(line)}</text>`).join('')}
+${project.tags.map((tag,i)=>`<g transform="translate(${18+i*95} 132)"><rect width="89" height="24" rx="12" fill="#161b22" stroke="#30363d"/><text x="44.5" y="16" text-anchor="middle" font-size="11" fill="#e2e8f0">${xml(tag)}</text></g>`).join('')}
+<path fill="${project.color}" d="m22 170 2 5 6 .5-4.5 4 1 6-5-3-5 3 1-6-4.5-4 6-.5Z"/>
+<text x="35" y="182" font-size="13" fill="#d6e0ee">${repo.stargazers_count} stars</text>
+<g stroke="${project.color}" fill="none" stroke-width="1.5"><circle cx="130" cy="174" r="2.5"/><circle cx="140" cy="174" r="2.5"/><circle cx="135" cy="185" r="2.5"/><path d="M130 177v2l5 3 5-3v-2"/></g>
+<text x="149" y="182" font-size="13" fill="#d6e0ee">${repo.forks_count} forks</text>
+</g></svg>\n`;
+}
+const cards = [];
+for (const project of featured) {
+  const repo = allRepos.find(r => r.name.toLowerCase() === project.name.toLowerCase());
+  if (!repo) continue;
+  const svg = projectSvg(project, repo);
+  const file = 'assets/project-profile-' + project.name.toLowerCase() + '.svg';
+  fs.writeFileSync(file, svg);
+  const version = crypto.createHash('sha256').update(svg).digest('hex').slice(0, 12);
+  cards.push(`### [${project.display}](https://github.com/${user}/${project.name})\n\n${project.lines.join(' ')}\n\n${project.tags.join(' · ')} · ${repo.stargazers_count} ${repo.stargazers_count === 1 ? 'star' : 'stars'} · ${repo.forks_count} ${repo.forks_count === 1 ? 'fork' : 'forks'}`);
+}
+const projectStart = '<!-- PROFILE_PROJECTS_START -->';
+const projectEnd = '<!-- PROFILE_PROJECTS_END -->';
+const hasProjectStart = nextReadme.includes(projectStart);
+const hasProjectEnd = nextReadme.includes(projectEnd);
+if (hasProjectStart !== hasProjectEnd) {
+  throw new Error('Incomplete featured project README markers.');
+}
+// When the curated section is omitted, still update the recent repository carousel
+// and its cache key without inserting a new section.
+if (hasProjectStart && hasProjectEnd) {
+  const section = '\n' + cards.join('\n\n') + '\n';
+  nextReadme = nextReadme.slice(0, nextReadme.indexOf(projectStart) + projectStart.length)
+    + '\n' + section + '\n' + nextReadme.slice(nextReadme.indexOf(projectEnd));
+}
+if (nextReadme !== readme) fs.writeFileSync(readmePath, nextReadme);
+console.log('Featured repositories: ' + repos.map(repo => repo.name).join(', '));

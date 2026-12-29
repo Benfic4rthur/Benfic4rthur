@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="88" viewBox="0 0 1000 88" role="img" aria-label="GitHub profile statistics">
+<rect x=".5" y=".5" width="999" height="87" rx="6" fill="#0d1117" stroke="#30363d"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif">
+<g transform="translate(0 0)"><text x="125" y="40" text-anchor="middle" font-size="25" font-weight="600" fill="#e6edf3">95</text><text x="125" y="61" text-anchor="middle" font-size="12" fill="#9da7b3">PUBLIC REPOSITORIES</text></g>
+<g transform="translate(250 0)"><line x1="0" y1="20" x2="0" y2="68" stroke="#30363d"/><text x="125" y="40" text-anchor="middle" font-size="25" font-weight="600" fill="#e6edf3">44</text><text x="125" y="61" text-anchor="middle" font-size="12" fill="#9da7b3">FOLLOWERS</text></g>
+<g transform="translate(500 0)"><line x1="0" y1="20" x2="0" y2="68" stroke="#30363d"/><text x="125" y="40" text-anchor="middle" font-size="25" font-weight="600" fill="#e6edf3">12</text><text x="125" y="61" text-anchor="middle" font-size="12" fill="#9da7b3">STARRED REPOSITORIES</text></g>
+<g transform="translate(750 0)"><line x1="0" y1="20" x2="0" y2="68" stroke="#30363d"/><text x="125" y="40" text-anchor="middle" font-size="25" font-weight="600" fill="#e6edf3">4,782</text><text x="125" y="61" text-anchor="middle" font-size="12" fill="#9da7b3">CONTRIBUTIONS / YEAR</text></g>
+</g></svg>

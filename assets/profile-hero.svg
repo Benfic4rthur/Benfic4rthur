@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="144" viewBox="0 0 1000 144" role="img" aria-labelledby="title description">
+  <title id="title">Arthur Benfica Graff</title>
+  <desc id="description">Software Engineer and Product Builder.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#161b22"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="998" height="142" rx="8"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="144" fill="url(#background)"/>
+    <g stroke="#424c59" fill="none" opacity=".24">
+      <path d="M840 -80 1100 180M810 -10 1030 210M900 -100 1120 120" stroke-width="1"/>
+      <circle cx="994" cy="-20" r="148"/><circle cx="994" cy="-20" r="190"/>
+    </g>
+    <g transform="translate(35 37)">
+      <rect width="70" height="70" rx="11" fill="#1b2531" stroke="#384657"/>
+      <g fill="none" stroke="#91a8c3" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m26 22-12 13 12 13m18-26 12 13-12 13M40 19 30 51"/>
+      </g>
+    </g>
+    <g font-family="system-ui,Segoe UI,Arial,sans-serif">
+      <text x="130" y="65" font-size="34" font-weight="700" fill="#e6edf3">Arthur Benfica Graff</text>
+      <text x="131" y="96" font-size="19" font-weight="450" fill="#9da7b3">Software Engineer · Product Builder</text>
+    </g>
+    <path d="M131 115H335" stroke="#627a95" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <rect x=".5" y=".5" width="999" height="143" rx="8" fill="none" stroke="#30363d"/>
+</svg>

@@ -39,7 +39,7 @@ Brazil-based software engineer with 19+ years of experience. I build backend sys
 </a>
 
 <a href="https://github.com/Benfic4rthur?tab=repositories">
-  <img src="./assets/profile-header-v8.svg?v=dc56bc99a02d" alt="Recently updated public repositories" width="100%" />
+  <img src="./assets/profile-header-v8.svg?v=686cf512d3ae" alt="Recently updated public repositories" width="100%" />
 </a>
 
 <img src="https://komarev.com/ghpvc/?username=Benfic4rthur&label=PROFILE%20VIEWS&style=flat-square&color=57606a&base=23300" alt="Profile views" />

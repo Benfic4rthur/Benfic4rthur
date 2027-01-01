@@ -35,7 +35,7 @@ Brazil-based software engineer with 19+ years of experience. I build backend sys
 <!-- PROFILE_STATS_END -->
 
 <a href="https://github.com/Benfic4rthur">
-  <img src="./assets/contributions-grid-v6.svg?v=5fa7db07ea0f" alt="GitHub contribution activity over the last 12 months" width="100%" />
+  <img src="./assets/contributions-grid-v6.svg?v=d34744adfc10" alt="GitHub contribution activity over the last 12 months" width="100%" />
 </a>
 
 <a href="https://github.com/Benfic4rthur?tab=repositories">
